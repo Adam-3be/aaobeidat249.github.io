@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Me - Adam Abdullah Mohammed Obeidat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact Me</a>
+    </nav>
+
+    <h1>Contact Me</h1>
+
+    <form id="contactForm">
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname"><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="text" id="email" name="email"><br><br>
+
+        <label for="country">Country:</label><br>
+        <input type="text" id="country" name="country"><br><br>
+
+        <label for="comments">Comments:</label><br>
+        <textarea id="comments" name="comments" rows="4"></textarea><br><br>
+
+        <button type="button" onclick="validateForm()">Submit</button>
+    </form>
+
+    <script>
+        function validateForm() {
+            var fullname = document.getElementById("fullname").value;
+            var email = document.getElementById("email").value;
+            var country = document.getElementById("country").value;
+            var comments = document.getElementById("comments").value;
+
+            if (fullname == "" || email == "" || country == "" || comments == "") {
+                alert("Please fill in all fields before submitting.");
+            } else {
+                alert("Form submitted successfully!");
+            }
+        }
+    </script>
+</body>
+
+</html>

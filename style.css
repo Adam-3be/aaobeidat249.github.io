@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: black;
+}
+
+nav {
+    background-color: navy;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+h1 {
+    color: navy;
+}
+
+h2 {
+    color: darkblue;
+    text-decoration: underline;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+}
+
+table {
+    border-collapse: collapse;
+    width: 60%;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+input,
+textarea {
+    width: 250px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: navy;
+    color: white;
+    padding: 8px 16px;
+    border: 1px solid black;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 14px;
+    color: gray;
+}
